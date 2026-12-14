@@ -9,8 +9,7 @@ This repository holds the public organization profile for [Blackwall-xs](https:/
 - `assets/social-org.png`: social card for the organization overview
 - `assets/social-core.png`: social card for blackwall-core
 - `assets/social-site.png`: social card for blackwall-site
-- `assets/social-plan.png`: social card for blackwall-plan-tasks
 
-The product repositories are [blackwall-core](https://github.com/Blackwall-xs/blackwall-core), [blackwall-site](https://github.com/Blackwall-xs/blackwall-site) and [blackwall-plan-tasks](https://github.com/Blackwall-xs/blackwall-plan-tasks).
+The product repositories are [blackwall-core](https://github.com/Blackwall-xs/blackwall-core) and [blackwall-site](https://github.com/Blackwall-xs/blackwall-site).
 
 Brand rules and source assets live in `blackwall-site/design-system/`. Colors: void `#080808`, carbon `#121212`, red `#e50914`, neon `#ff1f29`, ash `#8e8e93`, white `#f2f2f7`. The BW mark is the site favicon drawn as paths.
