@@ -5,6 +5,11 @@ This repository holds the public organization profile for [Blackwall-xs](https:/
 - `profile/README.md`: the organization page shown at https://github.com/Blackwall-xs
 - `assets/banner.png`: the profile banner
 - `assets/architecture.png`: the runtime shape diagram used by the profile
+- `assets/avatar.png`: the square BW mark avatar
+- `assets/social-org.png`: social card for the organization overview
+- `assets/social-core.png`: social card for blackwall-core
+- `assets/social-site.png`: social card for blackwall-site
+- `assets/social-plan.png`: social card for blackwall-plan-tasks
 
 The product repositories are [blackwall-core](https://github.com/Blackwall-xs/blackwall-core), [blackwall-site](https://github.com/Blackwall-xs/blackwall-site) and [blackwall-plan-tasks](https://github.com/Blackwall-xs/blackwall-plan-tasks).
 
