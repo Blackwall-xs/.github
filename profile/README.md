@@ -19,7 +19,7 @@ Gen9 Xbox executables are native x86-64 PE32+ binaries built for Microsoft's Gam
 
 ## Status
 
-No title runs end to end today. The loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite. The path from booting a real package to a presentable frame is under active development, tracked in the [plan repo](https://github.com/Blackwall-xs/blackwall-plan-tasks) and on the [project board](https://github.com/orgs/Blackwall-xs/projects/1).
+No title runs end to end today. The loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite. The path from booting a real package to a presentable frame is under active development, tracked as issues in the [plan repo](https://github.com/Blackwall-xs/blackwall-plan-tasks).
 
 ## Repositories
 
