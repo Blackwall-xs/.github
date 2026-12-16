@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://blackwall-xs.github.io/blackwall-site/">Project site</a> ·
+  <a href="https://blackwall-xs.github.io/">Project site</a> ·
   <a href="https://github.com/Blackwall-xs/blackwall-core">Core</a> ·
   <a href="https://discord.gg/eeuYhcP3av">Discord</a>
 </p>
@@ -25,7 +25,7 @@ No title runs end to end today. The loader, the XMem memory layer, the `d3d12_xs
 | Repository | What it is |
 |---|---|
 | [blackwall-core](https://github.com/Blackwall-xs/blackwall-core) | The runner itself: PE loader, XMem, `d3d12_xs` to PC D3D12, RDNA2 to DXIL, test suite. C++20 / CMake, GPL-3.0-or-later. |
-| [blackwall-site](https://github.com/Blackwall-xs/blackwall-site) | The project site: status, gates and technical overview. Vue, Vite, Tailwind. |
+| [Blackwall-xs.github.io](https://github.com/Blackwall-xs/Blackwall-xs.github.io) | The project site: status, gates and technical overview. Vue, Vite, Tailwind. |
 
 ## Build
 
