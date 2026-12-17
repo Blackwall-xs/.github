@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Blackwall-xs/.github/main/assets/banner.png" alt="Blackwall: Xbox Series X|S title runner for Windows x64" width="100%">
+  <img src="https://raw.githubusercontent.com/Blackwall-xs/.github/main/assets/banner.png" alt="Blackwall: Xbox Series X|S title runner for Windows x64, with the iceberg symbol (white tip, red lower body)" width="100%">
 </p>
 
 <p align="center">
