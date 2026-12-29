@@ -20,7 +20,7 @@ Gen9 Xbox executables are native x86-64 PE32+ binaries built for Microsoft's Gam
 
 ## Status
 
-GTA VI is now playable in compatibility mode through [blackwall-compatibility](https://github.com/Blackwall-xs/blackwall-compatibility) (`bwcompat.exe`), launched with [blackwall-lilith](https://github.com/Blackwall-xs/blackwall-lilith). On the native C++20 runner in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core), no title runs end to end yet: the loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite, and the path from booting a real package to a presentable frame is tracked as issues in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core/issues).
+The title is now playable in compatibility mode through [blackwall-compatibility](https://github.com/Blackwall-xs/blackwall-compatibility) (`bwcompat.exe`), launched with [blackwall-lilith](https://github.com/Blackwall-xs/blackwall-lilith). On the native C++20 runner in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core), no title runs end to end yet: the loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite, and the path from booting a real package to a presentable frame is tracked as issues in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core/issues).
 
 ## Repositories
 
