@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://blackwall-xs.github.io/">Project site</a> ·
   <a href="https://github.com/Blackwall-xs/blackwall-core">Core</a> ·
+  <a href="https://github.com/Blackwall-xs/blackwall-compatibility">Compatibility</a> ·
+  <a href="https://github.com/Blackwall-xs/blackwall-lilith">Lilith</a> ·
   <a href="https://discord.gg/eeuYhcP3av">Discord</a>
 </p>
 
@@ -18,13 +20,15 @@ Gen9 Xbox executables are native x86-64 PE32+ binaries built for Microsoft's Gam
 
 ## Status
 
-No title runs end to end today. The loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite. The path from booting a real package to a presentable frame is under active development, tracked as issues in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core/issues).
+GTA VI is now playable in compatibility mode through [blackwall-compatibility](https://github.com/Blackwall-xs/blackwall-compatibility) (`bwcompat.exe`), launched with [blackwall-lilith](https://github.com/Blackwall-xs/blackwall-lilith). On the native C++20 runner in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core), no title runs end to end yet: the loader, the XMem memory layer, the `d3d12_xs` to PC D3D12 layer, the RDNA2 to DXIL lifter and the shim DLLs exist and are exercised by the test suite, and the path from booting a real package to a presentable frame is tracked as issues in [blackwall-core](https://github.com/Blackwall-xs/blackwall-core/issues).
 
 ## Repositories
 
 | Repository | What it is |
 |---|---|
-| [blackwall-core](https://github.com/Blackwall-xs/blackwall-core) | The runner itself: PE loader, XMem, `d3d12_xs` to PC D3D12, RDNA2 to DXIL, test suite. C++20 / CMake, GPL-3.0-or-later. |
+| [blackwall-core](https://github.com/Blackwall-xs/blackwall-core) | The native runner itself: PE loader, XMem, `d3d12_xs` to PC D3D12, RDNA2 to DXIL, test suite. C++20 / CMake, GPL-3.0-or-later. |
+| [blackwall-compatibility](https://github.com/Blackwall-xs/blackwall-compatibility) | Compatibility runtime (`bwcompat.exe`): translated D3D12 path, optional native path, shader preparation, and in-game overlay. Rust, GPL-3.0-or-later. |
+| [blackwall-lilith](https://github.com/Blackwall-xs/blackwall-lilith) | Desktop launcher (`lilith-launcher.exe`) for both Core and Compatibility with isolated profiles, settings, saves, mods, and multiplayer management. C++20 / SDL3 / Dear ImGui, GPL-3.0-or-later. |
 | [Blackwall-xs.github.io](https://github.com/Blackwall-xs/Blackwall-xs.github.io) | The project site: status, gates and technical overview. Vue, Vite, Tailwind. |
 
 ## Build
